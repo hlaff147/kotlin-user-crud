@@ -1,6 +1,5 @@
 ---
 
-```markdown
 # 📌 User API – CRUD com Kotlin, Spring Boot e MongoDB
 
 Uma API REST simples para gerenciamento de usuários, desenvolvida em **Kotlin**, usando **Spring Boot** e **MongoDB**, sem Lombok e com uso de **DTOs** para requests e responses.
